@@ -2,7 +2,9 @@
 
 > [!IMPORTANT]
 > ### ABOUT THIS EXTENDED VERSION
->
+
+SRC in progress...
+
 > CrashEdit-Extended is an unofficial fork of the original
 > CrashEdit, featuring additional asset extraction and
 > optimization tools developed by BlackEndless.
